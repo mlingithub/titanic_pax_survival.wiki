@@ -26,5 +26,13 @@
       <td>0.858234</td>
       <td>0.854962</td>
     </tr>
+    <tr>
+      <th>2</th>
+      <td>01/01/2020 10:10:19</td>
+      <td>ac2fd6e770b3d10ccd7fdb380ad5aaeb94c851b1</td>
+      <td>master</td>
+      <td>0.842954</td>
+      <td>0.839695</td>
+    </tr>
   </tbody>
 </table>
