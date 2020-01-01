@@ -66,5 +66,13 @@
       <td>0.963497</td>
       <td>0.824427</td>
     </tr>
+    <tr>
+      <th>7</th>
+      <td>01/01/2020 10:45:33</td>
+      <td>1315e2d2cfe021470b62f5e65d43ef31bae1128d</td>
+      <td>deploy</td>
+      <td>0.971138</td>
+      <td>0.832061</td>
+    </tr>
   </tbody>
 </table>
